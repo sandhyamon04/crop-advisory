@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Trained model files (large binaries – store via Git LFS or DVC)
+models/*.pkl
+
+# Audio data (re-downloadable)
+tamil_audio/
+
+# Temporary TTS files
+*.mp3
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets – NEVER commit API keys
+.env
+secrets.json
